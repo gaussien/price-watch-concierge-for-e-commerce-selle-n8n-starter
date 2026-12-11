@@ -2,7 +2,7 @@
 
 Live e-commerce price & stock monitor (Shopify JSON, Schema.org JSON-LD, OpenGraph & HTML) with ready-to-import n8n workflow and Apify MCP support.
 
-**Try it live on Apify Store**: [Price Watch Concierge for E-commerce Sellers](https://apify.com/gaussien/price-watch-concierge-e-commerce)
+**Try it live on Apify Store**: [Price Watch Concierge for E-commerce Sellers](https://apify.com/gaussien/concierge-veille-prix-ecommerce-1208)
 
 ## 1. Import into n8n (30 seconds)
 1. Download `n8n-workflow.json` from this repository.
@@ -11,7 +11,7 @@ Live e-commerce price & stock monitor (Shopify JSON, Schema.org JSON-LD, OpenGra
 
 ## 2. Use with AI Agents (Claude / Cursor via Apify MCP)
 Add Apify MCP Server (`https://mcp.apify.com/`) to your AI client and call this Actor directly in one tool call:
-- Actor URL: https://apify.com/gaussien/price-watch-concierge-e-commerce
+- Actor URL: https://apify.com/gaussien/concierge-veille-prix-ecommerce-1208
 
 ## 3. Run via CLI / cURL
 ```bash
